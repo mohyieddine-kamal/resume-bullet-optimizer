@@ -1,12 +1,14 @@
 # Resume Bullet Point Optimizer 🚀
 
-An AI-powered tool that transforms weak resume bullet points into impactful, quantifiable statements using Google Gemini API.
+An AI-powered tool that rewrites weak resume bullet points into clear, impactful statements using the Google Gemini API. It keeps your real facts and figures, and marks where a number would help with a placeholder instead of inventing one.
 
 ## Demo
 
-**Before:** `Worked on Python project at CNRS`
+**Before:** `Worked on a Python script at CNRS that analyzed a graph of 600k nodes`
 
-**After:** `Engineered robust Python-based data pipelines at CNRS, optimizing research workflows and reducing computational processing time by 35%`
+**After:** `Developed a Python pipeline at CNRS to analyze a 600,000-node graph, cutting processing time by [X%]`
+
+The figure from the original (600k nodes) is kept, and the missing result is left as a placeholder to fill in.
 
 ## Features
 

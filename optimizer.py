@@ -11,6 +11,15 @@ def optimize_bullet(bullet):
     #Créer une instance du modèle génératif
     model = genai.GenerativeModel("gemini-3.8-flash")
     #Generer une version optimisée du bullet point
-    response = model.generate_content("You are a professional resume writer. Improve the following resume bullet point to make it more impactful and quantifiable. Use strong action verbs. Return ONLY the improved bullet point, nothing else, no explanation. Bullet point: " + bullet)
+    prompt = (
+        "You are a professional resume writer. Improve the following resume bullet point "
+        "to make it more impactful. Use strong action verbs and keep every fact from the "
+        "original. Never invent numbers, metrics, tools or results: keep the figures that "
+        "are given, and where a figure would help but is missing, insert a placeholder "
+        "such as [X%] or [N users] for the user to fill in. "
+        "Return ONLY the improved bullet point, nothing else, no explanation. "
+        "Bullet point: " + bullet
+    )
+    response = model.generate_content(prompt)
     #Retourner le texte de la réponse
     return response.text
