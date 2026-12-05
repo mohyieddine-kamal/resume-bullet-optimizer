@@ -7,7 +7,6 @@ cffi==2.1.1
 charset-normalizer==3.5.1
 click==8.5.0
 cryptography==50.0.1
-dotenv==0.9.9
 google-ai-generativelanguage==0.6.15
 google-api-core==2.33.0
 google-api-python-client==2.200.0

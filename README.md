@@ -13,8 +13,9 @@ The figure from the original (600k nodes) is kept, and the missing result is lef
 ## Features
 
 - ✅ AI-powered optimization using Google Gemini 3.8 Flash
+- ✅ Keeps your real facts and figures, never invents metrics
 - ✅ Clean web interface built with Streamlit
-- ✅ Instant results
+- ✅ Clear messages instead of a crash when input is empty or the API key is missing
 
 ## Tech Stack
 
@@ -22,6 +23,7 @@ The figure from the original (600k nodes) is kept, and the missing result is lef
 - Google Gemini API (gemini-3.8-flash)
 - Streamlit
 - python-dotenv
+- Pytest (unit tests)
 
 ## Installation
 
@@ -55,6 +57,16 @@ GEMINI_API_KEY=your_api_key_here
 6. Run the app
 ```bash
 streamlit run app.py
+```
+
+## Tests
+
+Unit tests cover the prompt building, the response cleaning and the input and
+API-key validation (no network or API key needed):
+
+```bash
+pip install -r requirements-dev.txt
+python -m pytest
 ```
 
 ## Author
